@@ -1,0 +1,365 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset
+      xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+            http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
+
+<url>
+  <loc>https://prod.cordeliakare.com/</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>1.00</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/about-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/contact-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/gallery</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/hospitals</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/login</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/faqs</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/terms-conditions</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/privacy-policy</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/refund-policy</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.80</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/appointment</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/appointment</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/appointment</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/password/reset</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.64</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/our-services</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/our-doctors</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/about-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/gallery</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/contact-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/testimonial</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/privacy-policy</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/terms-of-service</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/our-services</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/our-doctors</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/about-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/gallery</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/testimonial</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/privacy-policy</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/terms-of-service</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/our-services</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/our-doctors</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/about-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/gallery</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/contact-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/testimonial</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/appointment?doctor_id=28&amp;department_id=59</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/appointment?doctor_id=29&amp;department_id=60</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/appointment?doctor_id=32&amp;department_id=63</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/appointment?doctor_id=33&amp;department_id=64</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/privacy-policy</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/terms-of-service</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/our-services</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/our-doctors</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/about-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/gallery</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/contact-us</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/testimonial</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=222&amp;department_id=73</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=227&amp;department_id=71</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=228&amp;department_id=122</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=229&amp;department_id=121</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/privacy-policy</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/terms-of-service</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.51</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/appointment?doctor_id=37&amp;department_id=69</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/ashirbadclin/appointment?doctor_id=38&amp;department_id=68</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/epaskinclini/appointment?doctor_id=27&amp;department_id=57</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/appointment?doctor_id=34&amp;department_id=65</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/jiviyathehos/appointment?doctor_id=35&amp;department_id=66</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=173&amp;department_id=88</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=179&amp;department_id=85</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=178&amp;department_id=85</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=177&amp;department_id=85</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=176&amp;department_id=85</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=175&amp;department_id=86</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=174&amp;department_id=87</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+<url>
+  <loc>https://prod.cordeliakare.com/h/mahapatrahms/appointment?doctor_id=170&amp;department_id=88</loc>
+  <lastmod>2024-03-15T05:10:12+00:00</lastmod>
+  <priority>0.41</priority>
+</url>
+
+
+</urlset>
